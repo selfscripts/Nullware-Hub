@@ -627,4 +627,5 @@ end)
 task.spawn(function() while not isScriptDestroyed do task.wait(0.5); pcall(function() if config.states.effects then Lighting.Brightness = 3; Lighting.GlobalShadows = true; Lighting.FogColor = Color3.fromRGB(0, 0, 0); Lighting.FogEnd = 1000000000; Lighting.FogStart = 100 end; if config.states.enemies then removeEnemies() end end) end end)
 
 updateBtnVisuals()
-print("[Nullscape] " .. (isMobile and "MOBILE" : "PC") .. " READY | Mobile buttons: " .. (isMobile and "YES" : "NO"))
+-- print("Nullscape] -- " .. (isMobile and "MOBILE" or "PC") .. " READY ...")
+
